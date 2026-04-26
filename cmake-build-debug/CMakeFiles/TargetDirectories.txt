@@ -1,0 +1,3 @@
+C:/Users/Yousf/OneDrive/Desktop/newe/cmake-build-debug/CMakeFiles/BankSystem.dir
+C:/Users/Yousf/OneDrive/Desktop/newe/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Yousf/OneDrive/Desktop/newe/cmake-build-debug/CMakeFiles/rebuild_cache.dir
