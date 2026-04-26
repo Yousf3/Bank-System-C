@@ -26,16 +26,16 @@ int main()
 
                 printf("Enter amount to transfer: ");
                 scanf("%f", &amount);
-                transferMoney(&myBalance, &otherBalance, amount);
+                transferMoney(&myBalance, &otherBalance,amount);
             }
             else if (loginStatus == 2) {
 
-                printf("\n--- Welcome User %d ---\n", UserId);
-                checkBalance(balance);
+                printf("\n--- Welcome User %d ---\n", acc.UserId);
+                checkBalance(acc.balance);
 
                 printf("Enter amount to withdraw: ");
                 scanf("%f", &amount);
-                withdraw(&balance, amount);
+                withdraw(&acc.balance, amount);
             }
             else {
                 printf("\nLogin Failed! Invalid ID or Password.\n");

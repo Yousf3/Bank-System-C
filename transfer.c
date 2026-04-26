@@ -7,6 +7,7 @@ void transferMoney(float *senderBalance, float *receiverBalance, float amount)
         *senderBalance -= amount;
         *receiverBalance += amount;
         printf("Transfer Successful! Amount: %f\n",amount);
+        printf("Your balance = %f\n",*senderBalance);
     } else {
         printf("Transfer Failed! Insufficient Balance.\n");
     }

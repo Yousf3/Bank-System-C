@@ -28,3 +28,17 @@
 124	312	7986712347684650	BankSystem.exe	bed641caa2613c39
 18	168	7986738563269953	CMakeFiles/BankSystem.dir/bank.c.obj	710a3f34d49148e
 169	375	7986738564769582	BankSystem.exe	bed641caa2613c39
+98	606	7989375528916348	CMakeFiles/BankSystem.dir/bank.c.obj	710a3f34d49148e
+70	608	7989375528645823	CMakeFiles/BankSystem.dir/main.c.obj	d4afd3bc46479114
+109	609	7989375529018775	CMakeFiles/BankSystem.dir/Regestration.c.obj	ffe1ad146b12eb89
+609	1377	7989375534018995	BankSystem.exe	bed641caa2613c39
+137	401	7989379653579512	CMakeFiles/BankSystem.dir/transfer.c.obj	42f795991ea52391
+402	1137	7989379656227187	BankSystem.exe	bed641caa2613c39
+120	355	7989383281299606	CMakeFiles/BankSystem.dir/Regestration.c.obj	ffe1ad146b12eb89
+136	358	7989383281444020	CMakeFiles/BankSystem.dir/transfer.c.obj	42f795991ea52391
+102	362	7989383281111674	CMakeFiles/BankSystem.dir/main.c.obj	d4afd3bc46479114
+363	723	7989383283717600	BankSystem.exe	bed641caa2613c39
+12	250	7989384774369295	CMakeFiles/BankSystem.dir/bank.c.obj	710a3f34d49148e
+251	537	7989384776765400	BankSystem.exe	bed641caa2613c39
+86	336	7989387226432743	CMakeFiles/BankSystem.dir/bank.c.obj	710a3f34d49148e
+337	637	7989387228936353	BankSystem.exe	bed641caa2613c39
