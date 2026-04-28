@@ -1,6 +1,8 @@
-
 #include <stdio.h>
 #include "transfer.h"
+float myBalance = 3000.0;
+float otherBalance = 500.0;
+float amount;
 void transferMoney(float *senderBalance, float *receiverBalance, float amount)
 {
     if (*senderBalance >= amount) {
@@ -27,5 +29,27 @@ void withdraw(float *balance, float amount)
     else
     {
         printf("Withdraw Failed! Insufficient Balance.\n");
+    }
+}
+
+void choice_trasacthion(int *choice,float *targetBalance)
+{
+    switch (*choice)
+    {
+        case 1:
+            printf("Enter amount to transfer: ");
+            scanf("%f", &amount);
+             transferMoney(targetBalance,&otherBalance, amount);
+        break;
+        case 2:
+            printf("Enter Amount to Deposit: ");
+        scanf("%f", &amount);
+             deposit(targetBalance,  amount);
+        break;
+        case 3:
+            printf("Enter Amount to Withdraw: ");
+        scanf("%f", &amount);
+             withdraw( targetBalance,  amount);
+        break;
     }
 }

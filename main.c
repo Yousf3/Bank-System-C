@@ -4,10 +4,8 @@
 #include "transfer.h"
 int main()
     {
-    float myBalance = 3000.0;
-    float otherBalance = 500.0;
-    float amount;
-    int choice;
+
+    int choice,transfer_choice;
     int loginStatus;
     while (1) {
         printf("\n Welcome to Bank System\n");
@@ -23,19 +21,23 @@ int main()
             if (loginStatus == 1) {
                 printf("\n Welcome Admin \n");
                 checkBalance(myBalance);
-
-                printf("Enter amount to transfer: ");
-                scanf("%f", &amount);
-                transferMoney(&myBalance, &otherBalance,amount);
+                printf("1. Transfer \n");
+                printf("2. Deposit\n");
+                printf("3. Withdraw\n");
+                printf("Enter choice: ");
+                scanf("%d", &transfer_choice);
+                choice_trasacthion(&transfer_choice,&myBalance);
             }
             else if (loginStatus == 2) {
 
                 printf("\n--- Welcome User %d ---\n", acc.UserId);
                 checkBalance(acc.balance);
-
-                printf("Enter amount to withdraw: ");
-                scanf("%f", &amount);
-                withdraw(&acc.balance, amount);
+                printf("1. Transfer \n");
+                printf("2. Deposit\n");
+                printf("3. Withdraw\n");
+                printf("Enter choice: ");
+                scanf("%d", &transfer_choice);
+                choice_trasacthion(&transfer_choice,&acc.balance);
             }
             else {
                 printf("\nLogin Failed! Invalid ID or Password.\n");
